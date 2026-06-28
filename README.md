@@ -18,14 +18,31 @@ Web de solicitud de bots IRC profesionales para redes ChatHispano. Permite a fun
 - **MongoDB** (backend)
 - **react-hook-form** + **zod** (validación de formularios)
 
-## Arranque local
+## Comandos
 
 ```bash
+# Instalar dependencias
 yarn install
+
+# Desarrollo (hot reload)
 yarn dev
+
+# Producción
+yarn build
+yarn start
+
+# Exponer con túnel público (ngrok)
+ngrok http 3000
 ```
 
-Abre http://localhost:3000
+## Variables de entorno (`.env`)
+
+```env
+MONGO_URL=mongodb://localhost:27017
+DB_NAME=your_database_name
+NEXT_PUBLIC_BASE_URL=https://tu-dominio.com
+CORS_ORIGINS=*
+```
 
 ## Estructura
 
